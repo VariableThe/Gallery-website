@@ -47,9 +47,9 @@ function InteractivePhoto({ wrapperProps }: { wrapperProps: any }) {
         }}
       >
         {/* Render the original react-photo-album image inside our scaling container */}
-        {React.cloneElement(wrapperProps.children as React.ReactElement, {
+        {React.cloneElement(wrapperProps.children as React.ReactElement<{ style?: React.CSSProperties }>, {
           style: {
-            ...(wrapperProps.children as React.ReactElement).props.style,
+            ...(wrapperProps.children as React.ReactElement<{ style?: React.CSSProperties }>).props.style,
             width: "100%",
             height: "100%",
           }
